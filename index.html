@@ -2251,9 +2251,9 @@
   }
   requestAnimationFrame(frame);
 
-  /* === ПОДКЛЮЧЕНИЕ К TIKTOK LIVE (WS://LOCALHOST:8080) === */
+  /* === ПОДКЛЮЧЕНИЕ К TIKTOK LIVE (WS://LOCALHOST:21213) === */
   function connectTikTokWS() {
-    const ws = new WebSocket('ws://localhost:8080');
+    const ws = new WebSocket('ws://localhost:21213');
 
     ws.onopen = () => console.log('[WS] Подключено к чату стрима');
 
